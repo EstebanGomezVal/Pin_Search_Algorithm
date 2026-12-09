@@ -1,0 +1,182 @@
+
+===== PinSearch =====
+1. Cargar CSV
+2. Buscar
+3. Sugerir
+4. Quitar documento
+5. Guardar índice
+6. Cargar índice
+0. Salir
+Elige una opción: Ruta del CSV: Se cargaron 25 documentos.
+
+===== PinSearch =====
+1. Cargar CSV
+2. Buscar
+3. Sugerir
+4. Quitar documento
+5. Guardar índice
+6. Cargar índice
+0. Salir
+Elige una opción: Texto a buscar: ¿Cuántos resultados (k)?   1 -> 28.629586539888223
+  3 -> 15.616138112666302
+  19 -> 13.013448427221919
+
+===== PinSearch =====
+1. Cargar CSV
+2. Buscar
+3. Sugerir
+4. Quitar documento
+5. Guardar índice
+6. Cargar índice
+0. Salir
+Elige una opción: Texto a buscar: ¿Cuántos resultados (k)?   5 -> 9.853366411542549
+  25 -> 8.48983484140295
+  7 -> 8.48983484140295
+  2 -> 3.2844554705141826
+  6 -> 3.2844554705141826
+
+===== PinSearch =====
+1. Cargar CSV
+2. Buscar
+3. Sugerir
+4. Quitar documento
+5. Guardar índice
+6. Cargar índice
+0. Salir
+Elige una opción: Texto a buscar: ¿Cuántos resultados (k)?   3 -> 16.00424301448695
+  18 -> 7.069874128458572
+  17 -> 6.700776664521283
+
+===== PinSearch =====
+1. Cargar CSV
+2. Buscar
+3. Sugerir
+4. Quitar documento
+5. Guardar índice
+6. Cargar índice
+0. Salir
+Elige una opción: Texto a buscar: ¿Cuántos resultados (k)?   11 -> 19.714225091743202
+  13 -> 7.438971592395862
+  12 -> 6.700776664521283
+
+===== PinSearch =====
+1. Cargar CSV
+2. Buscar
+3. Sugerir
+4. Quitar documento
+5. Guardar índice
+6. Cargar índice
+0. Salir
+Elige una opción: Texto a buscar: ¿Cuántos resultados (k)?   15 -> 10.983377519057154
+  14 -> 4.4671844430141885
+  16 -> 4.4671844430141885
+
+===== PinSearch =====
+1. Cargar CSV
+2. Buscar
+3. Sugerir
+4. Quitar documento
+5. Guardar índice
+6. Cargar índice
+0. Salir
+Elige una opción: Prefijo: Sugerencias: [pan, pantalón, papel, paso, pastel]
+
+===== PinSearch =====
+1. Cargar CSV
+2. Buscar
+3. Sugerir
+4. Quitar documento
+5. Guardar índice
+6. Cargar índice
+0. Salir
+Elige una opción: Prefijo: Sugerencias: [cocina, colgantes, colores, combinaciones, combinados]
+
+===== PinSearch =====
+1. Cargar CSV
+2. Buscar
+3. Sugerir
+4. Quitar documento
+5. Guardar índice
+6. Cargar índice
+0. Salir
+Elige una opción: Prefijo: Sugerencias: [madera, madre, mano, manualidades, maquillaje]
+
+===== PinSearch =====
+1. Cargar CSV
+2. Buscar
+3. Sugerir
+4. Quitar documento
+5. Guardar índice
+6. Cargar índice
+0. Salir
+Elige una opción: Texto a buscar: ¿Cuántos resultados (k)? Error: La consulta está vacía o solo contiene palabras vacías.
+
+===== PinSearch =====
+1. Cargar CSV
+2. Buscar
+3. Sugerir
+4. Quitar documento
+5. Guardar índice
+6. Cargar índice
+0. Salir
+Elige una opción: Id del documento a quitar: Error: No existe el documento: 99
+
+===== PinSearch =====
+1. Cargar CSV
+2. Buscar
+3. Sugerir
+4. Quitar documento
+5. Guardar índice
+6. Cargar índice
+0. Salir
+Elige una opción: Texto a buscar: ¿Cuántos resultados (k)? Error: k debe ser un número entero.
+
+===== PinSearch =====
+1. Cargar CSV
+2. Buscar
+3. Sugerir
+4. Quitar documento
+5. Guardar índice
+6. Cargar índice
+0. Salir
+Elige una opción: Ruta donde guardar el índice: Índice guardado en salida/pins_ampliado.idx
+
+===== PinSearch =====
+1. Cargar CSV
+2. Buscar
+3. Sugerir
+4. Quitar documento
+5. Guardar índice
+6. Cargar índice
+0. Salir
+Elige una opción: Ruta del índice a cargar: Índice cargado desde salida/pins_ampliado.idx
+
+===== PinSearch =====
+1. Cargar CSV
+2. Buscar
+3. Sugerir
+4. Quitar documento
+5. Guardar índice
+6. Cargar índice
+0. Salir
+Elige una opción: Texto a buscar: ¿Cuántos resultados (k)?   6 -> 19.548579228128894
+
+===== PinSearch =====
+1. Cargar CSV
+2. Buscar
+3. Sugerir
+4. Quitar documento
+5. Guardar índice
+6. Cargar índice
+0. Salir
+Elige una opción: Ruta del índice a cargar: Error: Índice dañado o ilegible: data/pins.csv
+
+===== PinSearch =====
+1. Cargar CSV
+2. Buscar
+3. Sugerir
+4. Quitar documento
+5. Guardar índice
+6. Cargar índice
+0. Salir
+Elige una opción: ¡Hasta luego!
